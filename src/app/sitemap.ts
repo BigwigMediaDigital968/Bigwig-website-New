@@ -94,12 +94,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     /* ========= LOCATION PAGES ========= */
 
-    {
-      url: `${baseUrl}/digital-marketing-agency-bhopal`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
+    // {
+    //   url: `${baseUrl}/digital-marketing-agency-bhopal`,
+    //   lastModified: new Date(),
+    //   changeFrequency: "monthly",
+    //   priority: 0.8,
+    // },
     {
       url: `${baseUrl}/digital-marketing-agency-dehradun`,
       lastModified: new Date(),
