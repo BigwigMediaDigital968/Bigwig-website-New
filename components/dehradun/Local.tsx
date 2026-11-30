@@ -33,6 +33,15 @@ export function Rivers({
         fill={road}
         d="M0 0 H1000 V40 C 900 70, 820 30, 730 58 C 640 86, 560 40, 470 62 C 380 84, 300 44, 210 70 C 130 92, 60 60, 0 78 Z"
       />
+      {/* contour lines stepping down from the hills into the valley */}
+      <g fill="none" stroke={road} strokeWidth="2">
+        <path d="M0 112 C 70 92, 140 126, 220 104 C 310 80, 380 124, 470 100 C 560 78, 640 122, 730 96 C 820 72, 900 112, 1000 84" />
+        <path d="M0 146 C 90 128, 160 158, 250 140 C 340 122, 420 156, 500 140 C 600 120, 680 154, 760 134 C 850 114, 930 146, 1000 126" />
+        <path d="M0 182 C 120 168, 220 192, 330 178 C 440 164, 520 190, 620 176 C 720 162, 820 186, 1000 168" />
+        {/* the Shivaliks to the south */}
+        <path d="M0 520 C 140 500, 240 530, 360 512 C 520 488, 640 530, 780 508 C 880 492, 940 512, 1000 500" />
+        <path d="M0 556 C 160 540, 280 566, 420 548 C 580 528, 720 562, 860 544 C 920 536, 960 544, 1000 538" />
+      </g>
       <g fill="none" stroke={road} strokeWidth="6" strokeLinecap="round">
         {/* Rajpur Road, north to Clock Tower */}
         <path d="M640 40 C 610 130, 560 220, 470 312" />
@@ -55,7 +64,7 @@ export function Rivers({
         <g fill={labels} fontSize="22" fontStyle="italic" fontFamily="var(--font-numeral), Georgia, serif">
           <text x="80" y="40">Mussoorie hills</text>
           <text x="720" y="470">Rispana</text>
-          <text x="250" y="230">Bindal</text>
+          <text x="300" y="420">Bindal</text>
         </g>
       )}
     </svg>

@@ -16,7 +16,7 @@ import Studio from "./Studio";
 export default function DehradunPage() {
   return (
     <BriefProvider>
-      <main>
+      <main className="doon">
         <Hero />
         <Showcase />
         <Studio />

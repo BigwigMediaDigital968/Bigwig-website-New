@@ -208,3 +208,26 @@ body {
 .grecaptcha-badge {
   visibility: hidden;
 }
+
+/* ---------- Dehradun page: the Doon valley ----------
+   Mist for the ground and sal-forest green in place of the brand teal, scoped to the page. The hero ridgeline's
+   layers (components/dehradun/Valley) rise in once on load. */
+.doon {
+  --doon-mist: #e8efec;
+  --doon-sal: #1e4a3b;
+  --teal: var(--doon-sal);
+  background: var(--doon-mist);
+}
+
+@keyframes doon-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .doon-rise {
+    animation: doon-rise 1.1s var(--ease-out) both;
+  }
+}

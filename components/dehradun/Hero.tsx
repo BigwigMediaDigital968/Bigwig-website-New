@@ -10,6 +10,7 @@ import { EASE_OUT, PHONE_DISPLAY, PHONE_HREF, WhatsAppPill, focusRing } from "..
 import TrustedStrip from "../ui/TrustedStrip";
 import { reachOptions, useBrief, useBriefLabels } from "./Brief";
 import { Rivers } from "./Local";
+import Valley from "./Valley";
 import { DEHRADUN_WHATSAPP_HREF, areas, budgets, businesses, wants, wider } from "./content";
 
 /**
@@ -79,10 +80,11 @@ export default function Hero() {
   const errorList = Object.values(errors).filter(Boolean);
 
   return (
-    <section className="relative isolate overflow-hidden pb-12 pt-8 md:pb-16 md:pt-12">
+    <section className="relative isolate overflow-hidden pb-10 pt-8 md:pb-14 md:pt-12">
+      {/* morning sky over the valley; the ridgeline sits under the form (Valley) */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_40%_50%_at_85%_30%,rgba(167,235,242,0.6),transparent_70%)]"
+        className="pointer-events-none absolute inset-0 -z-20 bg-[linear-gradient(180deg,#f4f7f6_0%,var(--doon-mist)_45%)]"
       />
       <div className="wrap grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
         <div className="min-w-0 lg:col-span-7">
@@ -274,9 +276,11 @@ export default function Hero() {
         </div>
       </div>
 
+      <Valley className="pointer-events-none relative -z-10 -mt-6 block h-[150px] w-full sm:h-[190px] md:-mt-10 md:h-[260px]" />
+
       {/* clients */}
-      <div className="wrap mt-12">
-        <TrustedStrip label="Trusted by businesses across India" />
+      <div className="wrap mt-4">
+        <TrustedStrip label="Trusted by businesses across India" bordered={false} />
       </div>
     </section>
   );
