@@ -1,12 +1,22 @@
 "use client";
 
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
-import { branches } from "@/data/offices";
+import type { Office } from "@/data/offices";
 import { WhatsAppPill, focusRing } from "../ui";
 import { useBrief, useBriefLabels } from "./Brief";
 import { BHOPAL_WHATSAPP_HREF, areas } from "./content";
 
-const office = branches.find((b) => b.city === "Bhopal")!;
+// The Bhopal branch is commented out of the shared list in data/offices.ts (it feeds the contact page), so this
+// page keeps its own copy of the details rather than looking it up there.
+const office: Office = {
+  city: "Bhopal",
+  label: "Branch",
+  address: "Plot Number 2, near Hanuman Mandir, Idgah Hills, Bhopal, Madhya Pradesh 462001",
+  phoneDisplay: "+91 7827977879",
+  phoneHref: "tel:+917827977879",
+  mapUrl:
+    "https://www.google.com/maps/place/Bigwig+Digital/data=!4m2!3m1!1s0x0:0x39395dc0edfc0c60?sa=X&ved=1t:2428&hl=en-GB&ictx=111",
+};
 
 /**
  * Bhopal's two lakes and a few main roads, drawn loosely (not to scale) in a 1000×600 box. Area pins in
