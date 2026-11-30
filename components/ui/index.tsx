@@ -225,7 +225,7 @@ export function SectionHead({
 }
 
 /** wa.me link to our number (India by default) with a pre-filled message. */
-export const whatsappHref = (message: string, number = "919685892813") =>
+export const whatsappHref = (message: string, number = "917827977879") =>
   `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 
 export const WHATSAPP_HREF = whatsappHref(
@@ -273,8 +273,8 @@ export function WhatsAppPill({
     </a>
   );
 }
-export const PHONE_DISPLAY = "+91 96858 92813";
-export const PHONE_HREF = "tel:+919685892813";
+export const PHONE_DISPLAY = "+91 7827977879";
+export const PHONE_HREF = "tel:+917827977879";
 /** UAE number, used on the Dubai pages for calls and WhatsApp. */
 export const DUBAI_PHONE_NUMBER = "971588486324";
 export const DUBAI_PHONE_DISPLAY = "+971 58 848 6324";

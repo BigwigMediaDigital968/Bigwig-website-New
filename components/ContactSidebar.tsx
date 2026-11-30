@@ -38,7 +38,7 @@ const ContactSidebar: React.FC = () => {
           </a>
 
           <a
-            href="https://wa.me/+9196858 92813"
+            href="https://wa.me/+917827977879"
             target="_blank"
             rel="noopener noreferrer"
             className="w-12 h-14 bg-green-500 flex items-center justify-center text-white cursor-pointer"
@@ -47,7 +47,7 @@ const ContactSidebar: React.FC = () => {
           </a>
 
           <a
-            href="tel:+9196858 92813"
+            href="tel:+917827977879"
             className="w-12 h-14 bg-[var(--secondary-color)] flex items-center justify-center text-white cursor-pointer"
           >
             <FaPhoneAlt />

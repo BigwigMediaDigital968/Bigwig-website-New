@@ -234,7 +234,7 @@ export const faqs = [
   },
   {
     q: "Can we meet in person?",
-    a: "Yes. Visit our digital marketing agency in Bhopal at Plot Number 2, near Hanuman Mandir, Idgah Hills, or call or WhatsApp us on +91 96858 92813 to fix a time that suits you.",
+    a: "Yes. Visit our digital marketing agency in Bhopal at Plot Number 2, near Hanuman Mandir, Idgah Hills, or call or WhatsApp us on +91 7827977879 to fix a time that suits you.",
   },
   {
     q: "How soon will the phone ring?",

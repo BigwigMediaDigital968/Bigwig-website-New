@@ -9,7 +9,7 @@ interface WhatsAppButtonProps {
 
 export default function WhatsAppCtaButton({
   message="Hi! I'm interested in your digital marketing services.",
-  phoneNumber = "+919685892813",
+  phoneNumber = "+917827977879",
   text = "Chat on WhatsApp",
   className = "",
 }: WhatsAppButtonProps) {

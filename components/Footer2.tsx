@@ -135,7 +135,7 @@ function Footer2() {
                   </li>
                   <li className="flex items-center">
                     <FontAwesomeIcon icon={faPhone} className="mr-2" />
-                    +91 96858 92813
+                    +91 7827977879
                   </li>
                 </ul>
               </div>

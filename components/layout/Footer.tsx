@@ -53,7 +53,7 @@ const companyLinks = [
 // Branch / Regional landing pages (moved under logo section)
 const branchLinks = [
   { name: "Delhi, HQ", path: "/contact" },
-  { name: "Bhopal", path: "/digital-marketing-agency-bhopal" },
+  { name: "Dehradun", path: "/digital-marketing-agency-dehradun" },
   { name: "Goa", path: "/digital-marketing-agency-goa" },
   { name: "Dubai, UAE", path: "/digital-marketing-agency-dubai-uae" },
 ];

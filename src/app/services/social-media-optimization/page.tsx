@@ -244,7 +244,7 @@ const serviceSchema = {
     url: "https://www.bigwigmediadigital.com",
     logo: "https://www.bigwigmediadigital.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FBigwig_logo__final.f181d8a8.png&w=828&q=75",
     image: "https://www.bigwigmediadigital.com/assets/office-team.jpg",
-    telephone: "+91-9685892813",
+    telephone: "+91-7827977879",
     email: "support@bigwigmediadigital.com",
     address: {
       "@type": "PostalAddress",

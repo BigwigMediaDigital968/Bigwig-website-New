@@ -4,7 +4,7 @@ import Offices from "../../../components/contact/Offices";
 
 const title = "Contact BigWig Media Digital | Get Free Consultation";
 const description =
-  "Contact Bigwig Media Digital, Digital Marketing Agency in Delhi. Call +91 96858 92813 or visit us at Gulabi Bagh, Delhi. Get in Touch Now!";
+  "Contact Bigwig Media Digital, Digital Marketing Agency in Delhi. Call +91 7827977879 or visit us at Gulabi Bagh, Delhi. Get in Touch Now!";
 
 export const metadata: Metadata = {
   title,

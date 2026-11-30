@@ -393,19 +393,7 @@ export function HealthcareServiceTabs({
   );
 }
 
-/* ---------- local promotion: copy and checklist beside a stylised Delhi NCR map ---------- */
-
-// rough positions on a 400 x 320 map; not to scale
-const PINS: { name: string; x: number; y: number }[] = [
-  { name: "Rohini", x: 120, y: 62 },
-  { name: "Pitampura", x: 158, y: 92 },
-  { name: "Shalimar Bagh", x: 205, y: 70 },
-  { name: "West Delhi", x: 95, y: 145 },
-  { name: "Dwarka", x: 78, y: 205 },
-  { name: "South Delhi", x: 200, y: 205 },
-  { name: "Gurgaon", x: 120, y: 272 },
-  { name: "Noida", x: 318, y: 210 },
-];
+/* ---------- local promotion: copy and checklist beside a client's real Google Maps listing ---------- */
 
 export function LocalNcr({
   lead,
@@ -444,50 +432,18 @@ export function LocalNcr({
         </div>
 
         <motion.figure {...inView} variants={fadeUp} className="lg:col-span-6">
-          <div className="relative overflow-hidden rounded-[24px] bg-[var(--hc-bg)] p-4 ring-1 ring-inset ring-[var(--line)]">
-            <svg viewBox="0 0 400 320" role="img" aria-label="Local SEO for clinics and hospitals in Delhi NCR: a map of Delhi NCR with clinic locations" className="h-auto w-full">
-              <path
-                d="M60 40 C120 10 250 20 300 50 C350 80 380 150 370 220 C360 280 280 310 190 305 C110 300 40 270 30 200 C20 130 20 60 60 40 Z"
-                fill="#fff"
-                stroke="rgba(11,60,93,0.15)"
-                strokeWidth="1.5"
-              />
-              {/* Yamuna */}
-              <path d="M255 20 C245 80 275 120 262 170 C250 220 280 260 270 320" fill="none" stroke="rgba(26,166,166,0.45)" strokeWidth="6" strokeLinecap="round" />
-              {/* a few roads */}
-              <path d="M40 150 C140 140 240 160 370 150" fill="none" stroke="rgba(11,60,93,0.08)" strokeWidth="3" />
-              <path d="M150 20 C160 120 140 220 130 310" fill="none" stroke="rgba(11,60,93,0.08)" strokeWidth="3" />
-              {PINS.map((p) => (
-                <g key={p.name} transform={`translate(${p.x} ${p.y})`}>
-                  <circle r="9" fill="rgba(26,166,166,0.2)" />
-                  <circle r="4.5" fill="#0B3C5D" />
-                  <text x="12" y="4" fontSize="11" fontWeight="600" fill="#0B3C5D">
-                    {p.name}
-                  </text>
-                </g>
-              ))}
-            </svg>
-            {/* listing card, Google Maps style */}
-            <div aria-hidden className="absolute bottom-4 right-4 w-[min(15rem,60%)] rounded-2xl bg-white p-3.5 shadow-[0_18px_40px_-18px_rgba(11,60,93,0.45)] ring-1 ring-[var(--line)]">
-              <p className="text-sm font-semibold text-[var(--hc-deep)]">Your clinic</p>
-              <p className="mt-0.5 flex items-center gap-1 text-xs text-[var(--muted)]">
-                <span className="flex text-[#f5b301]">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} size={10} fill="currentColor" />
-                  ))}
-                </span>
-                Open now
-              </p>
-              <div className="mt-2.5 flex gap-1.5">
-                {["Directions", "Call", "Website"].map((a) => (
-                  <span key={a} className="rounded-full bg-[var(--hc-bg)] px-2 py-1 text-[0.62rem] font-medium text-[var(--hc-deep)]">
-                    {a}
-                  </span>
-                ))}
-              </div>
-            </div>
+          {/* real Google Maps screenshot: keep Google's logo and "Map data" line visible (required attribution) */}
+          {/* cropped from the top (object-bottom) so the listing card and the attribution stay in view */}
+          <div className="relative aspect-[845/560] overflow-hidden rounded-[24px] bg-[var(--hc-bg)] shadow-[0_30px_60px_-34px_rgba(11,60,93,0.55)] ring-1 ring-inset ring-[var(--line)]">
+            <Image
+              src="/industry/healthcare/google-maps-listing.webp"
+              alt="Google Maps listing for Dr Himanshu Verma, vascular surgeon in Gurugram, showing his rating and reviews"
+              fill
+              sizes="(min-width: 1024px) 45vw, 92vw"
+              className="object-cover object-bottom"
+            />
           </div>
-          <figcaption className="sr-only">Areas we serve in Delhi NCR</figcaption>
+          <figcaption className="mt-3 text-sm text-[var(--muted)]">A client&apos;s Google Business Profile, as patients see it on Google Maps.</figcaption>
           <ul className="mt-5 flex flex-wrap gap-2">
             {areas.map((a) => (
               <li key={a} className="rounded-full bg-[var(--surface)] px-3.5 py-1.5 text-sm font-medium ring-1 ring-inset ring-[var(--line)]">

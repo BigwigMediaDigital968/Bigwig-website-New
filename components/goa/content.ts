@@ -243,6 +243,6 @@ export const faqs = [
   },
   {
     q: "Can we meet your digital marketing agency in Goa team in person?",
-    a: "Yes. Our digital marketing agency in Goa works from SF-15, Prabhu Chambers, Mapusa, and we can come to your property or venue. Call +91 96858 92813 or message us on WhatsApp to fix a time.",
+    a: "Yes. Our digital marketing agency in Goa works from SF-15, Prabhu Chambers, Mapusa, and we can come to your property or venue. Call +91 7827977879 or message us on WhatsApp to fix a time.",
   },
 ];
