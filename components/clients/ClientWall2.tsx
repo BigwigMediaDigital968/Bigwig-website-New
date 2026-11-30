@@ -50,7 +50,7 @@ export default function ClientWall2() {
             <motion.div variants={fadeUp} className="max-w-2xl space-y-4 text-lg leading-relaxed text-[var(--muted)] lg:col-span-7">
               <p>
                 <span className="text-[var(--ink)]">
-                  Bigwig Media Digital has partnered with 500+ brands across India & Dubai.
+                  Bigwig Media Digital has partnered with 50+ brands across India & Dubai.
                 </span>{" "}
                 As a trusted digital marketing agency in Delhi, we’ve worked with brands across
                 industries to deliver measurable growth and strong digital presence.

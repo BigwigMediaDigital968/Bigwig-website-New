@@ -138,7 +138,7 @@ const portfolioItems = [
     image: "/pearls-india-showcase.png",
     stats: [
       { label: "Organic Traffic Growth", value: "320%" },
-      { label: "Keywords Ranked on Page 1", value: "500+" },
+      { label: "Keywords Ranked on Page 1", value: 50+ },
       { label: "Increase in Organic Revenue", value: "245%" },
     ],
     accentColor: "#0F4C81",
@@ -161,7 +161,7 @@ const portfolioItems = [
     image: "/rehnoor-jewels-showcase.png",
     stats: [
       { label: "Happy Customers Served", value: "50K+" },
-      { label: "Unique Jewelry Designs", value: "500+" },
+      { label: "Unique Jewelry Designs", value: 50+ },
       { label: "Customer Satisfaction", value: "98%" },
     ],
     accentColor: "#D4AF37",
@@ -184,7 +184,7 @@ const portfolioItems = [
     image: "/crownpoint-estates-leads.png",
     stats: [
       { label: "Local Search Visibility Growth", value: "420%" },
-      { label: "Monthly Qualified Leads", value: "500+" },
+      { label: "Monthly Qualified Leads", value: 50+ },
       { label: "Organic Conversion Rate Increase", value: "225%" },
     ],
     accentColor: "#1E3A8A",

@@ -5,7 +5,7 @@ import ClientWall2 from "../../../components/clients/ClientWall2";
 
 const title = "Our Clients | BigWig Media Digital Portfolio";
 const description =
-  "Bigwig Media Digital has partnered with 500+ brands across India & Dubai. See how our Digital Marketing Agency in Delhi drives real growth!";
+  "Bigwig Media Digital has partnered with 50+ brands across India & Dubai. See how our Digital Marketing Agency in Delhi drives real growth!";
 
 export const metadata: Metadata = {
   title,

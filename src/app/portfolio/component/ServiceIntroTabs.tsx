@@ -89,7 +89,7 @@ const SERVICE_TABS: ServiceTab[] = [
     image:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
     insetImage: "/pearls-india-showcase.png",
-    floatingStat: { value: "500+", label: "Page-1 Keywords" },
+    floatingStat: { value: 50+, label: "Page-1 Keywords" },
     accentColor: "#2563EB",
     href: "/services/search-engine-optimization",
   },

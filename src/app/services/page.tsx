@@ -5,7 +5,7 @@ import Testimonials from "../../../components/home/Testimonials";
 
 const title = "Digital Marketing Services in Delhi | SEO, PPC, SMM & More";
 const description =
-  "Explore Digital Marketing Services in Delhi, SEO, PPC, SMM, Web Dev, ORM & more. Trusted by 500+ brands. Contact Bigwig Media Digital Today!";
+  "Explore Digital Marketing Services in Delhi, SEO, PPC, SMM, Web Dev, ORM & more. Trusted by 50+ brands. Contact Bigwig Media Digital Today!";
 
 export const metadata: Metadata = {
   title,

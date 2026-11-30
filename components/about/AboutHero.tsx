@@ -9,7 +9,7 @@
 // const facts = [
 //   { value: "5+", label: "Years" },
 //   { value: "50+", label: "Experts" },
-//   { value: "500+", label: "Clients" },
+//   { value: 50+, label: "Clients" },
 //   { value: "360°", label: "Digital marketing" },
 // ];
 
@@ -90,7 +90,7 @@ import { EASE, PillLead, PillLink, fadeUp, maskUp, stagger } from "../ui";
 const facts = [
   { value: "5+", label: "Years" },
   // { value: "50+", label: "Experts" },
-  // { value: "500+", label: "Clients" },
+  // { value: 50+, label: "Clients" },
   { value: "360°", label: "Digital marketing" },
 ];
 

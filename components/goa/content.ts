@@ -180,7 +180,7 @@ export const work: Work[] = [
   { id: "himanshu", name: "Dr. Himanshu Verma", kind: "Orthopaedic clinic", stat: "3×", statLabel: "more appointments booked", img: "/himanshu-verma.png", width: 1920, height: 10811, href: "https://www.drhimanshuverma.com/" },
   { id: "rehnoor", name: "Rehnoor Jewels", kind: "Jewellery brand", stat: "380%", statLabel: "more keyword visibility", img: "/rehnoor-jewels-showcase.png", width: 1920, height: 10892, href: "https://www.rehnoorjewels.com/" },
   { id: "ethical", name: "Ethical Infrastructures", kind: "Real estate developer", stat: "300%+", statLabel: "qualified property enquiries", img: "/ethical-infrastructures-showcase.png", width: 1588, height: 7903, href: "https://www.ethicalinfrastructures.com/" },
-  { id: "pearls", name: "Pearls India", kind: "Online store", stat: "500+", statLabel: "keywords on Google’s first page", img: "/pearls-india-showcase.png", width: 1588, height: 8499, href: "https://pearlsindia.co.in/" },
+  { id: "pearls", name: "Pearls India", kind: "Online store", stat: 50+, statLabel: "keywords on Google’s first page", img: "/pearls-india-showcase.png", width: 1588, height: 8499, href: "https://pearlsindia.co.in/" },
 ];
 
 /* ---------- the plan form ---------- */

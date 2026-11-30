@@ -160,7 +160,7 @@ export const projects: Project[] = [
     name: "Pearls India",
     kind: "Online store",
     did: "SEO and content",
-    stat: "500+",
+    stat: 50+,
     statLabel: "keywords on Google’s first page",
     img: "/pearls-india-showcase.png",
     width: 1588,
