@@ -23,9 +23,11 @@ export default function ServiceHero({
   formSource,
   formCountry,
   formServices,
+  formTitleAs = "h2",
 }: {
   image: StaticImageData;
-  lead: string;
+  /** small line above the title; omitted when empty */
+  lead?: string;
   title: string;
   intro: React.ReactNode;
   /** label of the button that links to /contact, or a label and a link of its own */
@@ -36,7 +38,10 @@ export default function ServiceHero({
   formSource: string;
   formCountry?: string;
   formServices?: string[];
+  /** tag for the form's "Get in Touch" title; "p" keeps the look but drops it from the heading outline */
+  formTitleAs?: "h2" | "p";
 }) {
+  const FormTitle = formTitleAs;
   const sectionRef = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
   // photo slowly zooms and drifts as the hero scrolls away
@@ -70,8 +75,8 @@ export default function ServiceHero({
       <div className="wrap grid w-full gap-12 pb-16 pt-28 md:pt-32 lg:grid-cols-12 lg:items-center lg:gap-12 lg:pb-10 lg:pt-24">
         <div className="min-w-0 lg:col-span-7">
           {/* Text content (the LCP) is plain server-rendered HTML: it must not wait for hydration to become visible. */}
-          <p className="text-[0.95rem] font-medium text-[var(--cyan)]">{lead}</p>
-          <h1 className="mt-4 max-w-2xl text-[clamp(1.7rem,7.4vw,2.3rem)] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-4xl lg:text-[clamp(2.5rem,3.2vw,3rem)]">
+          {lead && <p className="mb-4 text-[0.95rem] font-medium text-[var(--cyan)]">{lead}</p>}
+          <h1 className="max-w-2xl text-[clamp(1.7rem,7.4vw,2.3rem)] font-semibold leading-[1.08] tracking-[-0.035em] sm:text-4xl lg:text-[clamp(2.5rem,3.2vw,3rem)]">
             {title}
           </h1>
           <div className="mt-6 max-w-xl text-base leading-relaxed text-white/80 md:text-lg">{intro}</div>
@@ -106,7 +111,7 @@ export default function ServiceHero({
           transition={{ duration: 1, delay: 0.5, ease: EASE }}
         >
           <p className="text-sm font-medium text-[var(--link)]">Send us a message</p>
-          <h2 className="mt-1 text-2xl font-semibold leading-tight tracking-tight">Get in Touch</h2>
+          <FormTitle className="mt-1 text-2xl font-semibold leading-tight tracking-tight">Get in Touch</FormTitle>
           <div className="mt-5">
             <EnquiryForm source={formSource} defaultCountry={formCountry} defaultServices={formServices} compact />
           </div>

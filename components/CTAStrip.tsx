@@ -8,6 +8,8 @@ interface CTAStripProps {
   ctaText?: string;
   kicker?: string;
   className?: string;
+  /** form source for lead tracking */
+  source?: string;
 }
 
 export default function CTAStrip({
@@ -16,6 +18,7 @@ export default function CTAStrip({
   ctaText = "Get a free strategy session",
   kicker = "LET'S CONNECT",
   className = "",
+  source = "cta_strip",
 }: CTAStripProps) {
   return (
     <section className={`w-full px-4 py-4 ${className}`}>
@@ -46,7 +49,7 @@ export default function CTAStrip({
 
         {/* Right Side Buttons (Both directly visible with high contrast) */}
         <div className="relative z-10 flex flex-wrap items-center justify-start sm:justify-end gap-3 pt-2 md:pt-0">
-          <PillLead source="cta_strip" tone="cyan">
+          <PillLead source={source} tone="cyan">
             {ctaText}
           </PillLead>
           <WhatsAppPill dark />

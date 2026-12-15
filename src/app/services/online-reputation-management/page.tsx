@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import heroImg from "../../../../Assets/Services hero/orm.jpg";
 import introImg from "../../../../Assets/services/16.jpg";
+import CTAStrip from "../../../../components/CTAStrip";
 import ServiceHero from "../../../../components/service/ServiceHero";
 import {
   OtherServices,
@@ -55,12 +55,12 @@ const services: ServiceItem[] = [
     desc: "Our tailored ORM strategies help reduce the impact of negative content while improving positive brand perception. Every plan is built around your specific challenge, whether it is a falling rating, a damaging article, or a competitor attack.",
   },
   {
-    title: "Brand Monitoring",
-    desc: "We track brand mentions across platforms and respond promptly to negative feedback. Early alerts help your team address potential reputation issues before they spread.",
-  },
-  {
     title: "Negative Content Removal & Search Repair",
     desc: "Where content violates platform policies or applicable law, we pursue removal through the appropriate reporting and review processes. When content cannot be removed, we publish accurate, useful, positive content to strengthen your online presence and help reduce the visibility of damaging search results over time.",
+  },
+  {
+    title: "Brand Monitoring",
+    desc: "We track brand mentions across platforms and respond promptly to negative feedback. Early alerts help your team address potential reputation issues before they spread.",
   },
   {
     title: "Social Media Management",
@@ -142,12 +142,14 @@ const process: ServiceStep[] = [
 ];
 
 const industries = [
-  "Brand Reputation Management",
-  "Corporate Reputation Management",
-  "Celebrity Reputation Management",
-  "Hotel ORM Services",
-  "Hospital ORM Services",
-  "Restaurant ORM Services",
+  "Healthcare",
+  "Hospitality & Hotels",
+  "Restaurants & Food Services",
+  "Real Estate",
+  "E-commerce & Retail",
+  "Education",
+  "Corporate & Professional Services",
+  "Entertainment & Public Figures",
 ];
 
 const faqs: ServiceFaqItem[] = [
@@ -221,45 +223,52 @@ export default function OnlineReputationManagementPage() {
 
       <ServiceHero
         image={heroImg}
-        lead="Online reputation management"
         title="ORM Services in Delhi – Improve Your Brand Image with Us"
         intro={
-          <p>
-            Your online reputation is often the first impression people have of
-            you. Before a customer calls, visits, or signs up, they search your
-            name, read your reviews, and scan the first page of Google. As an
-            online reputation management company in Delhi, we protect that first
-            impression by handling negative feedback with care, correcting what
-            can be corrected, and highlighting what makes your brand special, so
-            you don’t just manage your reputation; you shape it with confidence.
-          </p>
+          <>
+            <p>
+              Your online reputation is often the first impression people have
+              of you. Before a customer calls, visits, or signs up, they search
+              your name, read your reviews, and scan the first page of Google.
+            </p>
+            <p className="mt-4">
+              As an online reputation management company in Delhi, we protect
+              that first impression by handling negative feedback with care,
+              correcting what can be corrected, and highlighting what makes your
+              brand special, so you don’t just manage your reputation; you shape
+              it with confidence.
+            </p>
+          </>
         }
         cta="Get a free reputation audit"
         whatsappMessage="Hi BigWig Media Digital! I'm interested in your Online Reputation Management services and would like to discuss more."
         formSource="orm-hero"
         formServices={["ORM"]}
+        formTitleAs="p"
+      />
+
+      <ServiceCarousel
+        id="orm-strengthen"
+        lead="Protect your brand"
+        title="How Our ORM Services Strengthen Your Brand"
+        items={strengthen}
+        cta="Protect your brand"
+        source="orm-strengthen"
       />
 
       <ServiceIntro
-        lead="Online reputation management company in Delhi"
         title="A Trusted Online Reputation Management Company in Delhi"
         image={introImg}
         imageAlt="Online Reputation Management Services"
         body={
           <>
             <p>
-              Are you looking for a trusted Online Reputation Management company
-              in Delhi NCR to strengthen your brand image? Bigwig Media Digital
-              provides strategic and effective ORM services in Delhi to help
-              brands build credibility and maintain a positive presence online.
-            </p>
-            <p>
-              In today’s digital world, a single negative review or search
-              result can influence a purchasing decision before you ever get to
-              speak to the customer. That makes online reputation management in
-              Delhi essential for businesses that want to stay competitive and
-              keep customer trust, whether you run a clinic in Rohini, a
-              restaurant in Connaught Place, or a startup in Gurugram.
+              Your reputation is often the first thing customers see, and
+              sometimes the only thing that decides whether they choose you.
+              From a clinic in Rohini to a restaurant in Connaught Place or a
+              startup in Gurugram, Bigwig Media Digital&apos;s ORM services in
+              Delhi help you manage reviews, suppress negative search results,
+              and build a positive, trustworthy online presence.
             </p>
           </>
         }
@@ -274,61 +283,13 @@ export default function OnlineReputationManagementPage() {
         source="orm-services"
       />
 
-      {/* What Can and Can’t Be Removed */}
-      <ServiceArticle
-        lead="Setting Expectations"
-        title="What Can and Can’t Be Removed"
-        cta="Get a realistic ORM assessment"
-        source="orm-removal-expectations"
-        body={
-          <>
-            <p className="mb-6 font-medium text-gray-800">
-              Most negative content can’t simply be deleted, and anyone who
-              promises otherwise is overselling.
-            </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
-              <div className="p-4 border border-emerald-100 rounded-lg bg-emerald-50/40">
-                <h3 className="font-bold text-emerald-900 mb-2">
-                  Can often be removed
-                </h3>
-                <p className="text-sm text-gray-700">
-                  Spam, fake reviews, abusive or defamatory posts,
-                  impersonation, and personal information shared without
-                  consent, when the platform’s policy or the law supports it.
-                </p>
-              </div>
-
-              <div className="p-4 border border-amber-100 rounded-lg bg-amber-50/40">
-                <h3 className="font-bold text-amber-900 mb-2">
-                  Usually can’t be removed
-                </h3>
-                <p className="text-sm text-gray-700">
-                  Genuine customer complaints, accurate news coverage, and
-                  legitimate criticism.
-                </p>
-              </div>
-            </div>
-
-            <p className="mt-4 text-gray-700">
-              For the second group, we respond professionally, resolve the issue
-              where possible, encourage genuine positive feedback, and build
-              accurate content that reduces how much one negative result shapes
-              your first impression. We never buy fake reviews or create fake
-              profiles, because platforms detect them and the penalties can make
-              things worse.
-            </p>
-          </>
-        }
-      />
-
-      <ServiceCarousel
-        id="orm-strengthen"
-        lead="Protect your brand"
-        title="How Our ORM Services Strengthen Your Brand"
-        items={strengthen}
-        cta="Protect your brand"
-        source="orm-strengthen"
+      <CTAStrip
+        kicker="Free reputation audit"
+        title="See what customers find when they search your brand"
+        intro="Our Delhi ORM team will review your Google results, reviews and social mentions, and tell you what to fix first."
+        ctaText="Get a free reputation audit"
+        source="orm-cta-strip"
+        className="py-10 md:py-14"
       />
 
       <ServiceSteps
@@ -344,7 +305,7 @@ export default function OnlineReputationManagementPage() {
         source="orm-benefits"
         panels={[
           {
-            title: "Benefits of Strong Online Reputation Management in Delhi",
+            title: "Benefits of Strong Online Reputation",
             image:
               "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=1200&q=80",
             imageAlt: "Smartphone showing an app on a white desk",
@@ -419,11 +380,15 @@ export default function OnlineReputationManagementPage() {
       />
 
       <ServiceStatement
-        heading="Why Online Reputation Management Matters"
+        heading="Why ORM Matters"
         lead="Today’s consumers, especially younger ones, rely heavily on online reviews. A single negative comment can push someone toward a competitor before you’ve had a chance to speak to them."
         rest="Effective ORM protects your brand, supports sales, and builds long-term trust. It also matters beyond customers, because partners, investors, and job applicants search for you too. As an online reputation management company in Delhi, we help you keep a positive image and succeed online, and we do it in a way that holds up over time."
         cta="Start your project today"
         source="orm-cta"
+        image={{
+          src: "https://images.unsplash.com/photo-1758274252219-5f20097548c9?auto=format&fit=crop&w=1200&q=80",
+          alt: "Woman smiling while reading reviews on her phone",
+        }}
         photos={[
           {
             src: "https://images.unsplash.com/photo-1611262588024-d12430b98920?auto=format&fit=crop&w=600&q=80",

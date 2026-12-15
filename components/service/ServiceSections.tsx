@@ -100,7 +100,7 @@ export function ServiceIntro({
   imageAlt,
   collage,
 }: {
-  lead: string;
+  lead?: string;
   title: string;
   body: React.ReactNode;
   image: StaticImageData;
@@ -111,10 +111,12 @@ export function ServiceIntro({
     <section className="py-14 md:py-20">
       <div className="wrap grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
         <motion.div {...inView} variants={stagger(0.1)} className="min-w-0 lg:col-span-7">
-          <motion.p variants={fadeUp} className="text-[0.95rem] font-medium text-[var(--link)]">
-            {lead}
-          </motion.p>
-          <h2 className="h-section mt-3">
+          {lead && (
+            <motion.p variants={fadeUp} className="text-[0.95rem] font-medium text-[var(--link)]">
+              {lead}
+            </motion.p>
+          )}
+          <h2 className={`h-section ${lead ? "mt-3" : ""}`}>
             <span className="-mb-[0.14em] block overflow-hidden pb-[0.14em]">
               <motion.span variants={maskUp} className="block">
                 {title}
@@ -1415,6 +1417,7 @@ export function ServiceLogos({
 
 /** Long-form copy block on a white panel. */
 export function ServiceArticle({
+  id,
   lead,
   title,
   body,
@@ -1422,6 +1425,7 @@ export function ServiceArticle({
   source,
   image,
 }: {
+  id?: string;
   lead: string;
   title: string;
   body: React.ReactNode;
@@ -1431,7 +1435,7 @@ export function ServiceArticle({
   image?: { src: StaticImageData | string; alt: string };
 }) {
   return (
-    <section className="py-14 md:py-20">
+    <section id={id} className="scroll-mt-24 py-14 md:py-20">
       <div className="wrap">
         <div className="grid gap-10 rounded-[32px] bg-[var(--surface)] p-8 md:p-12 lg:grid-cols-12 lg:gap-16 lg:p-16">
           <motion.div {...inView} variants={stagger(0.1)} className="flex flex-col lg:col-span-5">
@@ -1471,10 +1475,10 @@ export function ServiceArticle({
 }
 
 /** FAQ accordion with the "Still have a question?" card. Emit FAQPage JSON-LD from the page. */
-export function ServiceFaq({ title, faqs, source }: { title: string; faqs: ServiceFaqItem[]; source: string }) {
+export function ServiceFaq({ id, title, faqs, source }: { id?: string; title: string; faqs: ServiceFaqItem[]; source: string }) {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <section className="px-2 md:px-3">
+    <section id={id} className="scroll-mt-24 px-2 md:px-3">
       <div className="mx-auto max-w-[1600px] rounded-[32px] bg-[var(--surface)] py-20 md:py-28">
         <div className="wrap grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
