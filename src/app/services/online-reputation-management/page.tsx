@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import heroImg from "../../../../Assets/Services hero/orm.jpg";
+import heroImg from "../../../../Assets/Services hero/orm-hero.jpg";
 import introImg from "../../../../Assets/services/16.jpg";
 import CTAStrip from "../../../../components/CTAStrip";
 import ServiceHero from "../../../../components/service/ServiceHero";

@@ -434,7 +434,7 @@ export default function RealEstateIndustryPage() {
             label: "growth in local search visibility, Crown Point Estates",
           },
           {
-            value: 50+,
+            value: "50+",
             label: "monthly qualified leads, Crown Point Estates",
           },
           {
