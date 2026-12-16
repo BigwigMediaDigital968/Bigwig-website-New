@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import heroImg from "../../../../Assets/Services hero/orm-hero.jpg";
-import introImg from "../../../../Assets/services/16.jpg";
+import introImg from "../../../../Assets/services/orm/orm.png";
+import brandImageImg from "../../../../Assets/services/orm/positive-brand-image.png";
+import negativeReviewsImg from "../../../../Assets/services/orm/negative-reviews.png";
+import socialMediaImg from "../../../../Assets/services/orm/social-media-presence.png";
 import CTAStrip from "../../../../components/CTAStrip";
 import ServiceHero from "../../../../components/service/ServiceHero";
 import {
@@ -76,9 +79,8 @@ const strengthen: ServiceItem[] = [
   {
     title: "Developing a Positive Brand Image",
     desc: "We build a credible, engaging brand presence through tailored content strategies, review enhancement, and multi-platform reputation management. The result is stronger visibility and more trust from customers who are still deciding.",
-    image:
-      "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "Two people shaking hands over a business deal",
+    image: brandImageImg,
+    imageAlt: "Consultant discussing brand strategy with two clients at a meeting table",
   },
   {
     title: "Brand Monitoring",
@@ -90,9 +92,8 @@ const strengthen: ServiceItem[] = [
   {
     title: "Responding to Negative Reviews",
     desc: "We respond professionally, address the customer's concern, and aim to turn dissatisfaction into a positive outcome. A calm, helpful reply is often read by future customers as proof that you care.",
-    image:
-      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "Two colleagues talking through a customer issue at a desk",
+    image: negativeReviewsImg,
+    imageAlt: "Professional carefully reading a customer review on a laptop",
   },
   {
     title: "Positive Content Promotion",
@@ -104,9 +105,8 @@ const strengthen: ServiceItem[] = [
   {
     title: "Strengthening Your Social Media Presence",
     desc: "We create tailored content, engage with followers, and make sure your platforms reflect authenticity and professionalism, building recognition and loyalty over time.",
-    image:
-      "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "Glossy 3D Instagram icon on pink",
+    image: socialMediaImg,
+    imageAlt: "Two team members reviewing social media content on a phone and laptop",
   },
 ];
 
