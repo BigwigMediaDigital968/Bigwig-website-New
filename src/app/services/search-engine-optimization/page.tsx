@@ -60,12 +60,8 @@ const ormLink = (label: string) => (
 
 const seoServices: ServiceItem[] = [
   {
-    title: "Enterprise SEO",
-    desc: "We help large and complex websites improve their search performance through technical audits, site architecture improvements, content optimisation, and scalable SEO strategies. Our approach supports websites with multiple categories, services, or business locations.",
-  },
-  {
-    title: "International SEO",
-    desc: "Reach customers in different countries with an international SEO strategy. We help review country-specific keyword opportunities, language targeting, website structure, and hreflang implementation where appropriate.",
+    title: "Local SEO",
+    desc: "Help nearby customers discover your business. Our local SEO services can include Google Business Profile optimisation, local keyword research, location pages, business information consistency, and review management guidance where appropriate.",
   },
   {
     title: "LLM SEO",
@@ -76,12 +72,16 @@ const seoServices: ServiceItem[] = [
     desc: "Search behaviour continues to evolve as AI-powered search features develop. We help businesses strengthen their SEO foundations through useful content, technical accessibility, clear page structure, and search-intent analysis to support visibility across changing search experiences.",
   },
   {
-    title: "Local SEO",
-    desc: "Help nearby customers discover your business. Our local SEO services can include Google Business Profile optimisation, local keyword research, location pages, business information consistency, and review management guidance where appropriate.",
-  },
-  {
     title: "Ecommerce SEO",
     desc: "Help customers discover your products through organic search. We optimise product and category pages, review product information, improve internal linking, and identify technical issues that may affect crawling, indexing, and product discovery.",
+  },
+  {
+    title: "Enterprise SEO",
+    desc: "We help large and complex websites improve their search performance through technical audits, site architecture improvements, content optimisation, and scalable SEO strategies. Our approach supports websites with multiple categories, services, or business locations.",
+  },
+  {
+    title: "International SEO",
+    desc: "Reach customers in different countries with an international SEO strategy. We help review country-specific keyword opportunities, language targeting, website structure, and hreflang implementation where appropriate.",
   },
   {
     title: "Technical SEO",
@@ -276,7 +276,7 @@ export default function SeoPage() {
       <ServiceHero
         image={heroImg}
         lead="Search engine optimization"
-        title="SEO Services in Delhi NCR"
+        title="SEO Agency in Delhi"
         intro={
           <div className="space-y-4">
             <p>
@@ -293,11 +293,11 @@ export default function SeoPage() {
         whatsappMessage="Hi BigWig Media Digital! I'm interested in your SEO services and would like to discuss more."
         formSource="seo-hero"
         formServices={["SEO"]}
+        formTitleAs="p"
       />
 
       <ServiceIntro
-        lead="SEO company in Delhi"
-        title="SEO Services Company in Delhi Focused on Visibility, Traffic and Conversions"
+        title="SEO Services Agency in Delhi Focused on Visibility, Traffic and Conversions"
         image={introImg}
         imageAlt="SEO Solutions for Growing Businesses"
         body={
@@ -331,7 +331,7 @@ export default function SeoPage() {
       <ServiceCarousel
         id="seo-services"
         lead="What we offer"
-        title="SEO Services in Delhi to Support Sustainable Business Growth"
+        title="SEO Solutions in Delhi to Support Sustainable Business Growth"
         intro="Every website has different SEO needs. Our SEO services focus on identifying the issues that affect your website, improving its search visibility, and helping the right audience find your business. We recommend activities according to your website, competition, and growth objectives."
         items={seoServices}
         cta="Boost your rankings today"
@@ -340,7 +340,7 @@ export default function SeoPage() {
 
       <ServiceCards
         lead="Why invest in SEO"
-        title="Why Invest in SEO Services in Delhi?"
+        title="Why Choose Our SEO Service in Delhi?"
         intro="SEO helps potential customers discover your business when they search for relevant products, services, and solutions. A well-planned SEO strategy can support visibility, qualified traffic, and long-term business growth."
         items={seoBenefits}
         cta="Start growing with SEO"

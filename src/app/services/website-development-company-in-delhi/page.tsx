@@ -126,6 +126,10 @@ const webServices: ServiceItem[] = [
     desc: "Dynamic websites for businesses that need real-time content, user interaction, and custom functionality, ideal for Delhi-based portals, directories, booking platforms, and membership sites.",
   },
   {
+    title: "E-commerce Website Development",
+    desc: "Online stores built for sales: product pages, cart, checkout, payment setup and order management on platforms such as Shopify and WordPress. We help you choose the platform that fits your catalogue and budget.",
+  },
+  {
     title: "Startup Website Design",
     desc: "We’ve partnered with numerous Delhi NCR startups from the ground up, helping them launch fast, look professional, and compete with established players from day one.",
   },
@@ -159,10 +163,6 @@ const webServices: ServiceItem[] = [
   {
     title: "PSD to HTML Design",
     desc: "We convert Photoshop and Figma designs into pixel-perfect, responsive HTML, preserving every design detail while ensuring fast load times and cross-browser compatibility.",
-  },
-  {
-    title: "E-commerce Website Development",
-    desc: "Online stores built for sales: product pages, cart, checkout, payment setup and order management on platforms such as Shopify and WordPress. We help you choose the platform that fits your catalogue and budget.",
   },
   {
     title: "WordPress and CMS Development",
@@ -524,29 +524,31 @@ export default function WebsiteDevelopmentPage() {
 
       <ServiceHero
         image={heroImg}
-        lead="Website development"
         title="Best Website Development Company in Delhi"
         intro={
           <p>
             <span className="text-white">
               We don’t just design websites. We engineer digital growth engines.
             </span>{" "}
-            With 5+ years of hands-on experience, we build websites for
-            businesses across Delhi NCR, from Connaught Place startups to
-            Gurugram enterprises and Noida e-commerce brands, that attract the
-            right audience and turn visitors into customers.
+            With 5+ years of hands-on experience, our website development
+            services help businesses across Delhi NCR, from Connaught Place
+            startups to Gurugram enterprises and Noida e-commerce brands,
+            attract the right audience and turn visitors into customers. As a
+            trusted web design and development partner in India, we combine
+            strategy, creativity, and technology to build websites that deliver
+            measurable business growth.
           </p>
         }
         cta="Request a free website consultation"
         whatsappMessage="Hi BigWig Media Digital! I'm interested in your Website Development services and would like to discuss more."
         formSource="website-hero"
         formServices={["Website Development"]}
+        formTitleAs="p"
       />
 
       <Partners />
 
       <ServiceIntro
-        lead="Website development company in Delhi NCR"
         title="Best Website Development Company in Delhi NCR"
         image={introImg}
         imageAlt="Best Web Development Company in Delhi"
@@ -567,17 +569,17 @@ export default function WebsiteDevelopmentPage() {
           <>
             <p>
               We help businesses across Delhi NCR, from real estate firms in
-              Greater Noida to healthcare clinics in Rohini, build a strong,
-              credible online presence. Our process is straightforward: we
+              Greater Noida to healthcare clinics in Rohini, build a strong
+              and credible online presence. Our process is straightforward. We
               understand your business goals, research your competition, plan a
               focused digital strategy and deliver a website that converts.
             </p>
             <p>
               Delhi’s market is competitive. Whether you’re targeting customers
               in Saket, Vasant Kunj, Lajpat Nagar or beyond, your website needs
-              to stand out in both design and search performance. We combine
-              strong design standards with an understanding of the local
-              business landscape.
+              to stand out in both design and search performance. Our website
+              development services in Delhi combine strong design standards
+              with an understanding of the local business landscape.
             </p>
           </>
         }
@@ -588,7 +590,7 @@ export default function WebsiteDevelopmentPage() {
       <ServiceCarousel
         id="website-services"
         lead="Web design company in Delhi"
-        title="Top Services by the Best Website Development Company in Delhi"
+        title="Website Design Solutions in Delhi for Businesses of Every Size"
         intro="End-to-end website design and development for businesses of all sizes, from solo entrepreneurs in Karol Bagh to corporate groups headquartered in Aerocity. Every website we build is custom-coded, performance-optimised, and SEO-ready from day one."
         items={webServices}
         cta="Get a free quote"
@@ -598,7 +600,7 @@ export default function WebsiteDevelopmentPage() {
       <ServiceCards
         lead="Website designing company in Delhi"
         title="Why Do Delhi Businesses Need a Custom Website?"
-        intro="A generic, template-based website won’t cut it in Delhi’s fast-moving market. Custom-designed websites give your business a distinct identity, build trust with local customers, and are built to perform, not just look good."
+        intro="A generic, template-based website won’t cut it in Delhi’s fast-moving market. As a leading web development agency in Delhi, we build custom-designed websites that give your business a distinct identity, build trust with local customers, and are made to perform, not just look good."
         items={customWebsite}
         cta="Book a website strategy call"
         source="website-custom"
@@ -606,7 +608,7 @@ export default function WebsiteDevelopmentPage() {
 
       <ServiceSteps
         id="website-process"
-        heading="Our Website Development Process in Delhi"
+        heading="Our Website Development Process"
         lead="A standard business website goes from brief to launch in 4 to 8 weeks."
         rest="Here’s what happens at each step, and what you can expect from us."
         steps={processSteps}
