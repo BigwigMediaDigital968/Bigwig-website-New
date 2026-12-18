@@ -4,10 +4,13 @@ import dynamic from "next/dynamic";
 
 import Hero from "../../components/home/Hero";
 import Partners from "../../components/home/Partners";
-import About from "../../components/home/About";
+import Approach from "../../components/home/Approach";
+import AboutUs from "../../components/home/AboutUs";
 import Clients from "../../components/home/Clients";
 import Steps from "../../components/home/Steps";
-import Services from "../../components/home/Services";
+import Solutions from "../../components/home/Solutions";
+import WhyTrust from "../../components/home/WhyTrust";
+import Different from "../../components/home/Different";
 import { faqs } from "@/data/homeData";
 
 
@@ -71,14 +74,21 @@ export default function Home() {
       {/* nav floats over the hero video on the homepage only */}
         <Hero />
         <Partners />
-        <About />
-        <Clients />
-        <Steps />
-        <Services />
-        <Testimonials />
-        <CaseStudies />
+        <Approach />
+                <Solutions />
+
+                <WhyTrust />
+                        <Clients />
+
+        <AboutUs />
+
+        <Different />
+
+        {/* <Steps /> */}
+        {/* <CaseStudies /> */}
+                <FAQ />
+
         <Blogs />
-        <FAQ />
     </>
   );
 }
