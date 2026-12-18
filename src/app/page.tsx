@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.bigwigmediadigital.com/og-bigwig.png",
+        url: "https://www.bigwigmediadigital.com/og-images/digital-marketing-agency-in-delhi.png",
       },
     ],
   },
