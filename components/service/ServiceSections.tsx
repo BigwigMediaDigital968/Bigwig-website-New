@@ -184,7 +184,7 @@ export function ServiceCards({
   promo,
 }: {
   id?: string;
-  lead: string;
+  lead?: string;
   title: string;
   intro?: React.ReactNode;
   subtitle?: string;
@@ -350,7 +350,7 @@ export function ServiceCarousel({
   source,
 }: {
   id?: string;
-  lead: string;
+  lead?: string;
   title: string;
   intro?: React.ReactNode;
   subtitle?: string;
@@ -855,12 +855,13 @@ export function ServiceStatement({
   image,
   photos,
 }: {
-  heading: string;
-  lead: string;
+  /** leave heading out to show only the photo strip */
+  heading?: string;
+  lead?: string;
   rest?: string;
   body?: React.ReactNode;
-  cta: string;
-  source: string;
+  cta?: string;
+  source?: string;
   /** photo or video under the heading */
   image?: MediaItem;
   /** photo or video items for the gallery strip */
@@ -906,9 +907,10 @@ export function ServiceStatement({
   return (
     <section className="py-14 md:py-20">
       <div className="wrap">
+        {heading && (
         <StatementHead
           heading={heading}
-          lead={lead}
+          lead={lead ?? ""}
           rest={rest}
           aside={
             image && (
@@ -925,16 +927,19 @@ export function ServiceStatement({
           }
         >
           {body && <div className="mt-4 space-y-4 leading-relaxed text-[var(--muted)]">{body}</div>}
-          <div className="mt-8">
-            <PillLead source={source}>{cta}</PillLead>
-          </div>
+          {cta && source && (
+            <div className="mt-8">
+              <PillLead source={source}>{cta}</PillLead>
+            </div>
+          )}
         </StatementHead>
+        )}
 
         {photos && (
           <motion.ul
             {...inView}
             variants={stagger(0.08)}
-            className="mt-14 grid grid-cols-[1fr_1.3fr_1fr] items-center gap-2 md:mt-20 md:grid-cols-[1fr_1.15fr_1.35fr_1.15fr_1fr] md:gap-4"
+            className={`${heading ? "mt-14 md:mt-20 " : ""}grid grid-cols-[1fr_1.3fr_1fr] items-center gap-2 md:grid-cols-[1fr_1.15fr_1.35fr_1.15fr_1fr] md:gap-4`}
           >
             {photos.slice(0, 5).map((p, i) => {
               const content = renderMedia({
@@ -1426,7 +1431,7 @@ export function ServiceArticle({
   image,
 }: {
   id?: string;
-  lead: string;
+  lead?: string;
   title: string;
   body: React.ReactNode;
   cta: string;
@@ -1439,10 +1444,12 @@ export function ServiceArticle({
       <div className="wrap">
         <div className="grid gap-10 rounded-[32px] bg-[var(--surface)] p-8 md:p-12 lg:grid-cols-12 lg:gap-16 lg:p-16">
           <motion.div {...inView} variants={stagger(0.1)} className="flex flex-col lg:col-span-5">
-            <motion.p variants={fadeUp} className="text-[0.95rem] font-medium text-[var(--link)]">
-              {lead}
-            </motion.p>
-            <h2 className="mt-3 text-[1.9rem] font-semibold leading-[1.08] tracking-[-0.03em] md:text-[2.4rem]">
+            {lead && (
+              <motion.p variants={fadeUp} className="text-[0.95rem] font-medium text-[var(--link)]">
+                {lead}
+              </motion.p>
+            )}
+            <h2 className={`${lead ? "mt-3 " : ""}text-[1.9rem] font-semibold leading-[1.08] tracking-[-0.03em] md:text-[2.4rem]`}>
               <span className="-mb-[0.14em] block overflow-hidden pb-[0.14em]">
                 <motion.span variants={maskUp} className="block">
                   {title}

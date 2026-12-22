@@ -402,8 +402,7 @@ export default function InfluencerMarketingPage() {
 
       <ServiceHero
         image={heroImg}
-        lead="Creator campaigns for brands"
-        title="Influencer Marketing Agency in Delhi for Brands Who Want Sales"
+        title="Best Influencer Marketing Agency in Delhi"
         intro={
           <p>
             People trust creators more than ads. We connect your brand with the
@@ -418,7 +417,6 @@ export default function InfluencerMarketingPage() {
       />
 
       <ServiceIntro
-        lead="Delhi focus"
         title="Creator Campaigns Built for Delhi Audiences"
         image={introImg}
         imageAlt="Influencer Marketing Services"
@@ -427,7 +425,7 @@ export default function InfluencerMarketingPage() {
             <p>
               Delhi has its own language of influence. Trends start in Khan
               Market, spread from Connaught Place, and travel through creators
-              people already trust. As an influencer marketing agency in Delhi,
+              people already trust. As an influencer marketing company in Delhi,
               we pair your brand with creators who understand this audience and
               back every decision with data.
             </p>
@@ -450,10 +448,46 @@ export default function InfluencerMarketingPage() {
         }
       />
 
+      {/* Campaign reels strip */}
+      <ServiceStatement
+        photos={[
+          {
+            src: "/influencers/influencers5.mp4",
+            isVideo: true,
+            href: "https://www.instagram.com/p/Deyp8zIPB_J/",
+            alt: "influencer marketing campaign reel 5",
+          },
+          {
+            src: "/influencers/influencers2.mp4",
+            isVideo: true,
+            href: "https://www.instagram.com/p/DdJZ26qFBW-/",
+            alt: "influencer marketing campaign reel 2",
+          },
+          {
+            src: "/influencers/influencers1.mp4",
+            isVideo: true,
+            href: "https://www.instagram.com/reel/DddMkrXgLe7/",
+            alt: "influencer marketing campaign reel 1",
+          },
+          {
+            src: "/influencers/influencers3.mp4",
+            isVideo: true,
+            href: "https://www.instagram.com/p/Dc05eNtEnd9/",
+            alt: "influencer marketing campaign reel 3",
+          },
+          {
+            src: "/influencers/influencers4.mp4",
+            isVideo: true,
+            href: "https://www.instagram.com/p/DaAfLowkUpN/",
+            alt: "influencer marketing campaign reel 4",
+          },
+        ]}
+      />
+
       <ServiceCarousel
         id="influencer-why-us"
         lead="Why Bigwig"
-        title="Why Brands Choose Bigwig Media Digital as Their Influencer Marketing Agency in Delhi"
+        title="Why Brands Trust BigWig for Influencer Marketing in Delhi"
         items={whyChoose}
         cta="Get a free influencer shortlist"
         source="influencer-why-us"
@@ -525,7 +559,7 @@ export default function InfluencerMarketingPage() {
 
       <ServiceSteps
         id="influencer-process"
-        heading="Our 6-Step Influencer Campaign Process"
+        heading="Our 6-Step Influencer Marketing Process"
         lead="How our influencer marketing agency in Delhi takes you from brief to ROI report in six steps."
         rest="Every stage is planned, measured, and shared with you."
         steps={workflow}
@@ -613,38 +647,6 @@ export default function InfluencerMarketingPage() {
         rest="Get in touch with the leading influencer marketing agency in Delhi and launch your next viral campaign today."
         cta="Start your campaign"
         source="influencer-cta"
-        photos={[
-          {
-            src: "/influencers/influencers5.mp4",
-            isVideo: true,
-            href: "https://www.instagram.com/p/Deyp8zIPB_J/",
-            alt: "influencer marketing campaign reel 5",
-          },
-          {
-            src: "/influencers/influencers2.mp4",
-            isVideo: true,
-            href: "https://www.instagram.com/p/DdJZ26qFBW-/",
-            alt: "influencer marketing campaign reel 2",
-          },
-          {
-            src: "/influencers/influencers1.mp4",
-            isVideo: true,
-            href: "https://www.instagram.com/reel/DddMkrXgLe7/",
-            alt: "influencer marketing campaign reel 1",
-          },
-          {
-            src: "/influencers/influencers3.mp4",
-            isVideo: true,
-            href: "https://www.instagram.com/p/Dc05eNtEnd9/",
-            alt: "influencer marketing campaign reel 3",
-          },
-          {
-            src: "/influencers/influencers4.mp4",
-            isVideo: true,
-            href: "https://www.instagram.com/p/DaAfLowkUpN/",
-            alt: "influencer marketing campaign reel 4",
-          },
-        ]}
       />
 
       <ServiceFaq

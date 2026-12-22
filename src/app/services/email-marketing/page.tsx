@@ -46,29 +46,6 @@ export const metadata: Metadata = {
 
 // Photos from Unsplash (images.unsplash.com is allowed in next.config)
 
-const introPhotos = [
-  {
-    src: "https://images.unsplash.com/photo-1556204975-1851fadab092?auto=format&fit=crop&w=600&q=80",
-    alt: "Mail app icon with unread messages",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1758274252219-5f20097548c9?auto=format&fit=crop&w=800&q=80",
-    alt: "Woman smiling while reading her phone",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1683117927786-f146451082fb?auto=format&fit=crop&w=900&q=80",
-    alt: "Blue envelope icon",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1615840287456-01c4cf540c55?auto=format&fit=crop&w=800&q=80",
-    alt: "Hands typing on a laptop",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=600&q=80",
-    alt: "Mail app on a phone home screen",
-  },
-];
-
 const whyChoose: ServiceItem[] = [
   {
     title: "Understanding of the Local Market",
@@ -271,14 +248,15 @@ export default function EmailMarketingPage() {
 
       <ServiceHero
         image={heroImg}
-        lead="Email marketing"
         title="Email Marketing Services in Delhi"
         intro={
           <p>
             Turn your email list into stronger customer relationships and
-            business growth. Bigwig Media Digital provides email marketing
-            services in Delhi to help businesses connect with the right audience
-            through relevant, well-planned email campaigns.
+            business growth. As a trusted{" "}
+            <strong>Email Marketing Company in Delhi</strong>, BigWig Media
+            Digital helps businesses connect with the right audience through
+            relevant, well-planned email campaigns that drive engagement and
+            conversions.
           </p>
         }
         cta="Book a free email consultation"
@@ -309,13 +287,11 @@ export default function EmailMarketingPage() {
         }
         cta="Get started today"
         source="email-intro"
-        photos={introPhotos}
       />
 
       <ServiceCarousel
         id="email-why-us"
-        lead="Why Bigwig"
-        title="Why Choose Bigwig Media Digital as an Email Marketing Agency in Delhi?"
+        title="Partner with the Right Email Marketing Company in Delhi"
         intro="Deep market insight, solid technical expertise, and creative, high-performing campaigns that help businesses grow consistently."
         items={whyChoose}
         cta="Talk to our email team"
@@ -325,7 +301,7 @@ export default function EmailMarketingPage() {
       <ServiceSteps
         id="email-process"
         heading="Our Complete Process for Email Marketing in Delhi"
-        lead="A good email campaign starts with a clear plan."
+        lead="A good email marketing campaign starts with a clear plan."
         rest=" We follow a structured process to understand your audience, create relevant messages, and improve campaign performance over time."
         steps={process}
       />

@@ -188,7 +188,7 @@ export function SectionHead({
   dark = false,
   className = "",
 }: {
-  lead: string;
+  lead?: string;
   title: React.ReactNode;
   actions?: React.ReactNode;
   dark?: boolean;
@@ -201,13 +201,15 @@ export function SectionHead({
       className={`flex flex-col gap-6 md:flex-row md:items-end md:justify-between ${className}`}
     >
       <div className="max-w-3xl">
-        <motion.p
-          variants={fadeUp}
-          className={`text-[0.95rem] font-medium ${dark ? "text-[var(--cyan)]" : "text-[var(--link)]"}`}
-        >
-          {lead}
-        </motion.p>
-        <h2 className="h-section mt-3">
+        {lead && (
+          <motion.p
+            variants={fadeUp}
+            className={`text-[0.95rem] font-medium ${dark ? "text-[var(--cyan)]" : "text-[var(--link)]"}`}
+          >
+            {lead}
+          </motion.p>
+        )}
+        <h2 className={`h-section ${lead ? "mt-3" : ""}`}>
           <span className="-mb-[0.14em] block overflow-hidden pb-[0.14em]">
             <motion.span className="block" variants={maskUp}>
               {title}

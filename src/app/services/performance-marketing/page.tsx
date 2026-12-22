@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import heroImg from "../../../../Assets/Services hero/PPC-1.jpg";
-import introImg from "../../../../Assets/services/7.jpg";
 import ServiceHero from "../../../../components/service/ServiceHero";
 import {
   OtherServices,
   ServiceArticle,
   ServiceCarousel,
   ServiceFaq,
-  ServiceIntro,
   type ServiceFaqItem,
   type ServiceItem,
 } from "../../../../components/service/ServiceSections";
@@ -242,16 +240,11 @@ export default function PerformanceMarketingPage() {
 
       <ServiceHero
         image={heroImg}
-        lead="Performance marketing"
-        title="Performance Marketing Services in Delhi"
+        title="Best Performance Marketing Company In Delhi"
         intro={
           <>
             <div>
-              <h2 className="text-xl md:text-2xl font-medium">
-                Google Ads, Meta Ads and lead generation campaigns tracked to
-                the leads and sales they produce
-              </h2>
-              <p className="mt-2">
+              <p>
                 Bigwig Media Digital is a performance marketing agency in Delhi
                 serving businesses across Delhi NCR, including Noida and
                 Gurgaon. We plan, launch and optimise paid campaigns on Google,
@@ -265,45 +258,11 @@ export default function PerformanceMarketingPage() {
         whatsappMessage="Hi BigWig Media Digital! I'm interested in your Performance Marketing services and would like to discuss more."
         formSource="performance-hero"
         formServices={["Performance Marketing"]}
-      />
-
-      <ServiceIntro
-        lead="Performance marketing agency in Delhi"
-        title="What Is Performance Marketing?"
-        image={introImg}
-        imageAlt="Performance marketing campaign planning"
-        body={
-          <>
-            <p>
-              Performance marketing is a form of digital advertising where
-              results are measured and optimised against specific actions, such
-              as a click, a form fill, a phone call or a purchase. Instead of
-              judging an ad by how many people saw it, you judge it by what
-              those people did next.
-            </p>
-            <p>
-              Platforms such as Google Ads and Meta Ads charge for clicks or
-              impressions, so the aim is to make sure that spend turns into
-              outcomes you can count. Conversion tracking connects each ad to a
-              result, which lets you stop what is not working and put more
-              budget behind what is.
-            </p>
-            <p>
-              This is different from traditional marketing, such as print or
-              hoardings, where it is hard to link spend to sales. In performance
-              marketing, cost per lead, cost per acquisition and return on ad
-              spend are visible, so decisions are based on numbers.
-            </p>
-            <p>
-              Understanding <a href="https://www.bigwigmediadigital.com/blogs/roi-full-form-meaning-formula-and-importance-in-marketing" className={inlineLink}> return on investment (ROI)</a> helps businesses evaluate the profitability of their marketing campaigns and make better investment decisions.
-            </p>
-          </>
-        }
+        formTitleAs="p"
       />
 
       <ServiceCarousel
         id="why-partner"
-        lead="Why partner with us"
         title="Our Performance Marketing Services in Delhi"
         // intro="When you’re searching for a performance-driven partner who understands what real growth looks like, we’re here to make it happen."
         items={performanceMarketingServices}
@@ -338,7 +297,6 @@ export default function PerformanceMarketingPage() {
       />
 
       <ServiceCarousel
-        lead="Industries we serve"
         title="How Our Performance Marketing Process Works"
         items={performanceMarketingProcess}
         cta="Discuss your industry"
@@ -433,7 +391,6 @@ export default function PerformanceMarketingPage() {
 
       {/* B8. Google Ads vs Meta Ads Section */}
       <ServiceArticle
-        lead="Platform Comparison"
         title="Google Ads vs Meta Ads: Which Is Right for Your Business?"
         cta="Find the right channel mix"
         source="performance-channel-comparison"
@@ -507,9 +464,11 @@ export default function PerformanceMarketingPage() {
             </div>
 
             <p className="mt-4">
-              Many businesses use both: Google to capture demand and Meta to
-              build it and bring visitors back. We recommend a mix after
-              reviewing your goals, budget and market.
+              Many businesses use both, and our performance marketing services
+              in Delhi combine Google Ads to capture existing demand with Meta
+              Ads to build brand awareness and bring potential customers back.
+              We recommend the right mix after understanding your business
+              goals, budget and target market.
             </p>
           </>
         }
@@ -607,8 +566,7 @@ export default function PerformanceMarketingPage() {
 
       {/* B11. Pricing */}
       <ServiceArticle
-        lead="Investment & Costs"
-        title="How Performance Marketing Pricing Works in Delhi"
+        title="What Does Performance Marketing Cost in Delhi?"
         cta="Get a transparent quote"
         source="performance-pricing"
         body={
@@ -646,7 +604,7 @@ export default function PerformanceMarketingPage() {
       {/* B12. Who It Is For, Mistakes, and How to Choose */}
       <ServiceArticle
         lead="Strategic Fit & Best Practices"
-        title="Who It Is For, Common Mistakes, and How to Choose"
+        title="Who Benefits from Performance Marketing In Delhi & Why?"
         cta="Schedule a consultation"
         source="performance-guide"
         body={
