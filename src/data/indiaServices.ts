@@ -96,7 +96,7 @@ export const indiaServices: ServiceItem[] = [
   {
     title: "Graphic Designing & Video Editing",
     desc: "Logos, ad creatives, reels and product videos that make your brand stand out.",
-    href: "/services/graphic-designing",
+    href: "/services/graphic-design-services-in-delhi",
     bullets: [
       "Logos and brand identities",
       "Ad creatives sized for every platform",

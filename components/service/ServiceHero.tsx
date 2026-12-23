@@ -19,6 +19,7 @@ export default function ServiceHero({
   intro,
   cta,
   whatsappMessage,
+  secondaryCta,
   facts,
   formSource,
   formCountry,
@@ -34,6 +35,8 @@ export default function ServiceHero({
   cta: string | { label: string; href: string };
   /** pre-filled WhatsApp text; the site-wide default when omitted */
   whatsappMessage?: string;
+  /** second button in place of the WhatsApp one, e.g. a link to the work section */
+  secondaryCta?: { label: string; href: string };
   facts?: HeroFact[];
   formSource: string;
   formCountry?: string;
@@ -84,7 +87,13 @@ export default function ServiceHero({
             <PillLink href={typeof cta === "string" ? "/contact" : cta.href} tone="cyan">
               {typeof cta === "string" ? cta : cta.label}
             </PillLink>
-            <WhatsAppPill href={whatsappMessage ? whatsappHref(whatsappMessage) : undefined} dark />
+            {secondaryCta ? (
+              <PillLink href={secondaryCta.href} tone="ghostDark">
+                {secondaryCta.label}
+              </PillLink>
+            ) : (
+              <WhatsAppPill href={whatsappMessage ? whatsappHref(whatsappMessage) : undefined} dark />
+            )}
           </div>
 
           {facts && facts.length > 0 && (

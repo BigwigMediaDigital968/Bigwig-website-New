@@ -158,8 +158,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/services/graphic-designing`,
-      lastModified: new Date("2025-08-14"),
+      url: `${baseUrl}/services/graphic-design-services-in-delhi`,
+      lastModified: new Date("2026-12-23"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/services/video-editing-services-in-delhi`,
+      lastModified: new Date("2026-12-23"),
       changeFrequency: "weekly",
       priority: 0.9,
     },

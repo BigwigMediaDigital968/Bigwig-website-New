@@ -282,20 +282,16 @@ export default function ContentMarketingPage() {
 
       <ServiceHero
         image={heroImg}
-        lead="Content ranks, engages, and converts."
         title="Content Marketing Services in Delhi"
         intro={
           <p>
             <span className="text-white">
-              Content helps your business build trust, answer customer questions
-              and communicate its value.
+              At Bigwig Media Digital, we work as a content marketing agency in
+              Delhi, creating content that gives your brand a clear voice.
             </span>{" "}
-            At Bigwig Media Digital, our content marketing services in Delhi
-            help businesses create useful, engaging and SEO-focused content for
-            their target audience. From blog articles and website copy to social
-            media content and content strategy, we help you share the right
-            message across relevant digital channels and support your business
-            goals.
+            From SEO blogs and website landing pages to social media posts and
+            brand storytelling, we turn business ideas into content that
+            attracts, informs and converts.
           </p>
         }
         cta="Request a free content audit"
@@ -305,8 +301,7 @@ export default function ContentMarketingPage() {
       />
 
       <ServiceIntro
-        lead="Content marketing company in Delhi"
-        title="Leading Content Marketing Company in Delhi for Business Growth"
+        title="A Results-Driven Content Marketing Company in Delhi"
         image={introImg}
         imageAlt="Content Marketing Services in Delhi"
         body={
@@ -358,7 +353,7 @@ export default function ContentMarketingPage() {
 
       <ServiceCarousel
         lead="How we work"
-        title="Our Process for Strategic Content Marketing in Delhi"
+        title="Our Content Marketing Process In Delhi"
         items={process}
         cta="Start with a content audit"
         source="content-process"

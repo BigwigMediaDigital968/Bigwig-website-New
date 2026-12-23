@@ -139,7 +139,7 @@ const services: ServiceItem[] = [
       <>
         We coordinate scripts, concepts, and{" "}
         <Link
-          href="/services/graphic-designing"
+          href="/services/graphic-design-services-in-delhi"
           className="font-medium underline underline-offset-4 hover:opacity-75"
         >
           visual design
@@ -264,7 +264,7 @@ const workflow: ServiceStep[] = [
         We coordinate creative briefs, feedback, and approvals while protecting
         each creator's unique voice. Our{" "}
         <Link
-          href="/services/graphic-designing"
+          href="/services/graphic-design-services-in-delhi"
           className="font-medium underline underline-offset-4 hover:opacity-75"
         >
           visual design

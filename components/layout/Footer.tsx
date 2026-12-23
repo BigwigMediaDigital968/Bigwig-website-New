@@ -75,7 +75,8 @@ const serviceLinks = [
   { name: "ORM Services", path: "/services/online-reputation-management" },
   { name: "Influencer Marketing", path: "/services/influencer-marketing" },
   { name: "Email Marketing", path: "/services/email-marketing" },
-  { name: "Graphic Design & Video", path: "/services/graphic-designing" },
+  { name: "Graphic Design", path: "/services/graphic-design-services-in-delhi" },
+  { name: "Video Editing", path: "/services/video-editing-services-in-delhi" },
   { name: "Affiliate Marketing", path: "/services/affiliate-marketing" },
   { name: "Content Marketing", path: "/services/content-marketing" },
 ];

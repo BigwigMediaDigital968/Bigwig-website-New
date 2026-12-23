@@ -51,8 +51,14 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // graphic design and video editing were split into two pages
+        source: "/services/graphic-designing",
+        destination: "/services/graphic-design-services-in-delhi",
+        permanent: true,
+      },
+      {
         source: "/blogs/cgi-ads-agency-in-delhi-ai-powered-cgi-advertising",
-        destination: "/services/graphic-designing",
+        destination: "/services/graphic-design-services-in-delhi",
         permanent: true, // ✅ 301 redirect
       },
       {
@@ -88,7 +94,7 @@ const nextConfig: NextConfig = {
       {
         source:
           "/blogs/leading-graphic-designing-agency-in-delhi-expert-company-bigwig-media-digital",
-        destination: "/services/graphic-designing",
+        destination: "/services/graphic-design-services-in-delhi",
         permanent: true,
       },
       {
@@ -131,7 +137,7 @@ const nextConfig: NextConfig = {
       {
         source:
           "/blogs/video-shoot-agency-in-delhi-professional-video-shoot-services",
-        destination: "/services/graphic-designing",
+        destination: "/services/graphic-design-services-in-delhi",
         permanent: true,
       },
       // {

@@ -132,7 +132,7 @@ export default function Services() {
           <Tile
             className="lg:col-span-4"
             title="Graphic designing & video editing"
-            href="/services/graphic-designing"
+            href="/services/graphic-design-services-in-delhi"
             desc="Logos, ad creatives and edited video that make every launch and listing stand out."
           >
             <div

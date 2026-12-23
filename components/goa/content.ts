@@ -63,7 +63,7 @@ export const services: Service[] = [
   {
     name: "Graphic designing & video editing",
     line: "Logos, ad creatives and edited reels that stop the scroll.",
-    href: "/services/graphic-designing",
+    href: "/services/graphic-design-services-in-delhi",
     photo: { src: "https://images.unsplash.com/photo-1642516864959-0b3a40416c13?auto=format&fit=crop&w=900&q=80", alt: "A green Goan headland above a sandy bay" },
     proof: { kind: "shoot", label: "Reel edit, South Goa" },
   },

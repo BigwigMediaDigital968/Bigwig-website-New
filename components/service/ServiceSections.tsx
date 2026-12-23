@@ -805,7 +805,8 @@ function StatementHead({
   children,
 }: {
   heading: string;
-  lead: string;
+  /** omit to show only the heading (and children) */
+  lead?: string;
   rest?: string;
   /** shown under the heading, filling the left column when the right one runs long */
   aside?: React.ReactNode;
@@ -823,11 +824,16 @@ function StatementHead({
         </h2>
         {aside}
       </div>
-      <motion.div variants={fadeUp} className="max-w-2xl lg:col-span-6 lg:pt-2">
-        <p className="text-lg leading-relaxed md:text-xl">
-          {lead}
-          {rest && <span className="text-[var(--muted)]"> {rest}</span>}
-        </p>
+      <motion.div
+        variants={fadeUp}
+        className={`max-w-2xl lg:col-span-6 ${lead ? "lg:pt-2" : "lg:flex lg:max-w-none lg:items-end lg:justify-end"}`}
+      >
+        {lead && (
+          <p className="text-lg leading-relaxed md:text-xl">
+            {lead}
+            {rest && <span className="text-[var(--muted)]"> {rest}</span>}
+          </p>
+        )}
         {children}
       </motion.div>
     </motion.div>
@@ -1040,7 +1046,7 @@ export function ServiceTimeline({
 }: {
   id?: string;
   heading: string;
-  lead: string;
+  lead?: string;
   rest?: string;
   steps: { title: string; desc: React.ReactNode }[];
   cta?: string;

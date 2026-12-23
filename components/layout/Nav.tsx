@@ -30,14 +30,18 @@ const SERVICE_ORDER = [
   "/services/online-reputation-management",
   "/services/influencer-marketing",
   "/services/email-marketing",
-  "/services/graphic-designing",
-  "/services/affiliate-marketing",
+  "/services/graphic-design-services-in-delhi",
+  "/services/video-editing-services-in-delhi",
 ];
+// services left out of the menu (their pages still exist)
+const HIDDEN_FROM_MENU = ["/services/affiliate-marketing"];
 const rank = (slug: string) => {
   const i = SERVICE_ORDER.indexOf(slug);
   return i === -1 ? SERVICE_ORDER.length : i;
 };
-const menuServices = [...services].sort((a, b) => rank(a.slug) - rank(b.slug));
+const menuServices = services
+  .filter((s) => !HIDDEN_FROM_MENU.includes(s.slug))
+  .sort((a, b) => rank(a.slug) - rank(b.slug));
 
 const links = [
   { title: "Clients", slug: "/clients" },
@@ -61,7 +65,8 @@ const OVERLAY_PATHS = [
   "/services/website-development-company-in-delhi",
   "/services/email-marketing",
   "/services/social-media-optimization",
-  "/services/graphic-designing",
+  "/services/graphic-design-services-in-delhi",
+  "/services/video-editing-services-in-delhi",
   "/services/affiliate-marketing",
   "/services/influencer-marketing",
   "/services/online-reputation-management",

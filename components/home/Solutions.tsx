@@ -25,7 +25,7 @@ const solutions = [
   },
   {
     title: "Graphic Designing & Video Editing",
-    href: "/services/graphic-designing",
+    href: "/services/graphic-design-services-in-delhi",
   },
 ];
 

@@ -95,9 +95,14 @@ export const services = [
     desc: "Personalized and automated email marketing campaigns designed to nurture leads, improve retention, and increase customer lifetime value.",
   },
   {
-    title: "Graphic Designing & Video Editing",
-    slug: "/services/graphic-designing",
-    desc: "Creative visuals and high-converting videos developed to strengthen your brand identity and campaign performance.",
+    title: "Graphic Designing",
+    slug: "/services/graphic-design-services-in-delhi",
+    desc: "On-brand social posts, ad creatives and campaign visuals that stop the scroll and explain your offer.",
+  },
+  {
+    title: "Video Editing",
+    slug: "/services/video-editing-services-in-delhi",
+    desc: "Raw footage edited into Reels, YouTube videos, ads and brand films, sized for every platform.",
   },
   {
     title: "Affiliate Marketing",

@@ -64,10 +64,17 @@ export const serviceCards: ServiceCard[] = [
     icon: orm,
   },
   {
-    title: "Graphic Designing & Video Editing",
+    title: "Graphic Designing",
     tagline: "Designs that speak louder than words!",
     desc: "We create eye-catching visuals that reflect your brand and grab attention instantly.",
-    href: "/services/graphic-designing",
+    href: "/services/graphic-design-services-in-delhi",
+    icon: graphic,
+  },
+  {
+    title: "Video Editing",
+    tagline: "Raw footage, ready to post!",
+    desc: "We edit Reels, YouTube videos, ads and brand films sized for every platform.",
+    href: "/services/video-editing-services-in-delhi",
     icon: graphic,
   },
   {

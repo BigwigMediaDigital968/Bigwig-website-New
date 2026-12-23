@@ -2,7 +2,7 @@
 
 import Image, { type StaticImageData } from "next/image";
 import { m as motion } from "framer-motion";
-import { PillLead, SectionHead, fadeUp, inView, stagger } from "../../ui";
+import { PillLead, PillLink, SectionHead, fadeUp, inView, stagger } from "../../ui";
 
 export type GalleryPost = { image: StaticImageData | string; alt: string };
 
@@ -41,6 +41,7 @@ export default function StaticWorkGallery({
   cta = "Get creatives for your brand",
   source = "smo-gallery",
   posts = smoPosts,
+  more,
 }: {
   lead?: string;
   title?: string;
@@ -48,11 +49,14 @@ export default function StaticWorkGallery({
   cta?: string;
   source?: string;
   posts?: GalleryPosts;
+  /** a link (e.g. to the portfolio) in place of the quote button */
+  more?: { label: string; href: string };
 }) {
   return (
     <section className="py-14 md:py-20">
       <div className="wrap">
-        <SectionHead lead={lead} title={title} actions={<PillLead source={source}>{cta}</PillLead>} />
+        <SectionHead lead={lead} title={title} actions={more ? <PillLink href={more.href}>{more.label}</PillLink> : <PillLead source={source}>{cta}</PillLead>}
+        />
         <motion.p {...inView} variants={fadeUp} className="mt-6 max-w-3xl text-lg leading-relaxed text-[var(--muted)]">
           {intro}
         </motion.p>
