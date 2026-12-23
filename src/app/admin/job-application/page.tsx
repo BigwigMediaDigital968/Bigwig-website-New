@@ -26,7 +26,7 @@ const JobApplication = () => {
   const [currentPage, setCurrentPage] = useState(1);
 
   useEffect(() => {
-    fetch(`${process.env.NEXT_PUBLIC_API_BASE}/api/jobs/all`)
+    fetch(`${process.env.NEXT_PUBLIC_API_BASE}/api/all`)
       .then((res) => res.json())
       .then((data) => {
         const sorted = data.sort(
