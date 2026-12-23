@@ -86,7 +86,7 @@ export default function ApplicationForm() {
     try {
       setLoading(true);
       setError("");
-      await axios.post("https://bigwigdigitalbackend.onrender.com/api/submit-job", data, {
+      await axios.post(`${process.env.NEXT_PUBLIC_API_BASE}/api/submit-job`, data, {
         headers: { "Content-Type": "multipart/form-data" },
       });
       setFormData(EMPTY);

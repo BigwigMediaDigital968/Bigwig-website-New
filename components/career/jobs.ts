@@ -5,7 +5,7 @@ export const CAREERS_WHATSAPP_HREF = whatsappHref(
   "Hi BigWig Media Digital! I'd like to know about career opportunities at Bigwig.",
 );
 
-export const JOBS_API = "https://bigwigdigitalbackend.onrender.com/api";
+export const JOBS_API = `${process.env.NEXT_PUBLIC_API_BASE}/api`;
 
 export interface Job {
   _id: string;

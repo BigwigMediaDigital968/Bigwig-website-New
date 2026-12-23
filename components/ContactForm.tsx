@@ -130,7 +130,7 @@ const ContactForm = ({ singleService }: ContactFormProps) => {
 
     try {
       await axios.post(
-        "https://bigwigdigitalbackend.onrender.com/api/lead/send-otp",
+        `${process.env.NEXT_PUBLIC_API_BASE}/api/lead/send-otp`,
         formData,
       );
 
