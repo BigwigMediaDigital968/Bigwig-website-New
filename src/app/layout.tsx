@@ -66,19 +66,6 @@ export default function RootLayout({
               subOrganization: [
                 {
                   "@type": "LocalBusiness",
-                  name: "BigWig Digital - Bhopal Branch",
-                  address: {
-                    "@type": "PostalAddress",
-                    streetAddress:
-                      "Plot Number 2, near Hanuman Mandir, Idgah Hills",
-                    addressLocality: "Bhopal",
-                    addressRegion: "Madhya Pradesh",
-                    postalCode: "462001",
-                    addressCountry: "IN",
-                  },
-                },
-                {
-                  "@type": "LocalBusiness",
                   name: "BigWig Digital - Goa Branch",
                   address: {
                     "@type": "PostalAddress",
@@ -125,26 +112,6 @@ export default function RootLayout({
                   ],
                   opens: "11:00",
                   closes: "19:30",
-                },
-              },
-              {
-                "@context": "https://schema.org",
-                "@type": "LocalBusiness",
-                name: "BigWig Digital - Bhopal Branch",
-                image:
-                  "https://www.bigwigdigital.in/assets/bigwig%20digital%20logo%20(11)-T8_kDtlw.png",
-                url: "https://bigwigdigital.in",
-                telephone: "+91 7827977879",
-                hasMap:
-                  "google.com/maps/place/Bigwig+Digital/data=!4m2!3m1!1s0x0:0x39395dc0edfc0c60?sa=X&ved=1t:2428&hl=en-GB&ictx=111",
-                address: {
-                  "@type": "PostalAddress",
-                  streetAddress:
-                    "Plot Number 2, near Hanuman Mandir, Idgah Hills",
-                  addressLocality: "Bhopal",
-                  addressRegion: "Madhya Pradesh",
-                  postalCode: "462001",
-                  addressCountry: "IN",
                 },
               },
               {
