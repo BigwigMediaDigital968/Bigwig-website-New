@@ -203,9 +203,9 @@ const ContactForm = ({ singleService }: ContactFormProps) => {
 
   return (
     <div className="w-full max-w-md mx-auto bg-white/10 backdrop-blur-md border border-white/20 rounded-xl shadow-lg p-6 space-y-4">
-      <h3 className="text-xl font-bold text-white">
+      <p className="text-xl font-bold text-white">
         {step === "done" ? "Thank You!" : "Get in Touch"}
-      </h3>
+      </p>
 
       {/* ---------------- FORM STEP ---------------- */}
       {step === "form" && (

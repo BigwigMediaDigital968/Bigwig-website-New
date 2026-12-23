@@ -81,7 +81,7 @@ export default function IndustryHero({
           transition={{ duration: 1, delay: 0.5, ease: EASE }}
         >
           <p className="text-sm font-medium text-[var(--link)]">Send us a message</p>
-          <h2 className="mt-1 text-2xl font-semibold leading-tight tracking-tight">Get in Touch</h2>
+          <p className="mt-1 text-2xl font-semibold leading-tight tracking-tight">Get in Touch</p>
           <div className="mt-5">
             <EnquiryForm source={formSource} defaultServices={formServices} compact />
           </div>

@@ -24,7 +24,7 @@ export default function ServiceHero({
   formSource,
   formCountry,
   formServices,
-  formTitleAs = "h2",
+  formTitleAs = "p",
 }: {
   image: StaticImageData;
   /** small line above the title; omitted when empty */
@@ -41,7 +41,7 @@ export default function ServiceHero({
   formSource: string;
   formCountry?: string;
   formServices?: string[];
-  /** tag for the form's "Get in Touch" title; "p" keeps the look but drops it from the heading outline */
+  /** tag for the form's "Get in Touch" title; defaults to "p" so it stays out of the heading outline */
   formTitleAs?: "h2" | "p";
 }) {
   const FormTitle = formTitleAs;
