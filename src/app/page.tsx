@@ -72,23 +72,18 @@ export default function Home() {
       />
 
       {/* nav floats over the hero video on the homepage only */}
-        <Hero />
-        <Partners />
-        <Approach />
-                <Solutions />
-
-                <WhyTrust />
-                        <Clients />
-
-        <AboutUs />
-
-        <Different />
-
-        {/* <Steps /> */}
-        {/* <CaseStudies /> */}
-                <FAQ />
-
-        <Blogs />
+      <Hero />
+      <Partners />
+      <Approach />
+      <Solutions />
+      <WhyTrust />
+      <Clients />
+      <AboutUs />
+      <Different />
+      {/* <Steps /> */}
+      {/* <CaseStudies /> */}
+      <FAQ />
+      <Blogs />
     </>
   );
 }
