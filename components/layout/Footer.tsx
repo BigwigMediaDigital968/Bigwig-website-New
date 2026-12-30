@@ -25,6 +25,7 @@ import {
   maskUp,
   stagger,
 } from "../ui";
+import { SOCIAL_LINKS } from "../../src/data/socialLinks";
 
 const HEADLINE = "Ready to grow your brand online?";
 const SUBLINE =
@@ -103,23 +104,23 @@ const socials = [
   {
     icon: faFacebookF,
     label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61575340735142",
+    href: SOCIAL_LINKS.facebook,
   },
   {
     icon: faInstagram,
     label: "Instagram",
-    href: "https://www.instagram.com/bigwig.media.digital?igsh=ODhpeTJzcDRpa25q",
+    href: SOCIAL_LINKS.instagram,
   },
   {
     icon: faYoutube,
     label: "YouTube",
-    href: "https://www.youtube.com/@BigwigMediaDigital",
+    href: SOCIAL_LINKS.youtube,
   },
-  { icon: faXTwitter, label: "X", href: "https://x.com/bigwig_digital" },
+  { icon: faXTwitter, label: "X", href: SOCIAL_LINKS.x },
   {
     icon: faLinkedin,
     label: "LinkedIn",
-    href: "https://in.linkedin.com/company/bigwig-media-digital",
+    href: SOCIAL_LINKS.linkedin,
   },
 ];
 

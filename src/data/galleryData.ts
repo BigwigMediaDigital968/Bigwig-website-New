@@ -16,6 +16,7 @@ import pearls from "../../Assets/gallery/pearls.png";
 
 // ---------- IMPORT REEL ITEMS ----------
 import { reelItems } from "./reelData";
+import { SOCIAL_LINKS } from "./socialLinks";
 
 // ---------- IMPORT POST IMAGES ----------
 import cgi1 from "../../Assets/gallery/cgi1.png";
@@ -76,16 +77,16 @@ export type WorkItem =
 const socialLinks = [
   {
     platform: "instagram",
-    url: "https://www.instagram.com/bigwigmediadigital",
+    url: SOCIAL_LINKS.instagram,
   },
   {
     platform: "facebook",
-    url: "https://www.facebook.com/people/Bigwig-Digital/61575340735142/",
+    url: SOCIAL_LINKS.facebook,
   },
-  { platform: "twitter", url: "https://x.com/bigwig_digital" },
+  { platform: "twitter", url: SOCIAL_LINKS.x },
   {
     platform: "linkedin",
-    url: "https://in.linkedin.com/company/bigwig-media-digital",
+    url: SOCIAL_LINKS.linkedin,
   },
 ];
 

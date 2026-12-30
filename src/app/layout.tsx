@@ -9,6 +9,7 @@ import MotionRoot from "../../components/layout/MotionRoot";
 import Nav from "../../components/layout/Nav";
 import Footer from "../../components/layout/Footer";
 import SiteChrome from "../../components/layout/SiteChrome";
+import { SOCIAL_LINKS } from "../data/socialLinks";
 
 const sans = Schibsted_Grotesk({
   subsets: ["latin"],
@@ -55,11 +56,11 @@ export default function RootLayout({
               url: "https://bigwigdigital.in",
               logo: "https://www.bigwigdigital.in/assets/bigwig%20digital%20logo%20(11)-T8_kDtlw.png",
               sameAs: [
-                "https://www.facebook.com/bigwigmediadigital/",
-                "https://x.com/bigwig_digital",
-                "https://www.instagram.com/bigwig.media.digital",
-                "https://www.youtube.com/@BigwigMediaDigital",
-                "https://in.linkedin.com/company/bigwig-media-digital",
+                SOCIAL_LINKS.facebook,
+                SOCIAL_LINKS.x,
+                SOCIAL_LINKS.instagram,
+                SOCIAL_LINKS.youtube,
+                SOCIAL_LINKS.linkedin,
                 "https://in.pinterest.com/bigwigmediadigital/",
               ],
               // Explicitly nested references to child branch locations

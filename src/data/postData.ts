@@ -12,6 +12,7 @@ import static4 from "../../Assets/gallery/BigWig Static Post (3).png";
 import static5 from "../../Assets/gallery/BigWig Static Post (4).png";
 import static6 from "../../Assets/gallery/BigWig Static Post (5).png";
 import { StaticImageData } from "next/image";
+import { SOCIAL_LINKS } from "./socialLinks";
 
 export type SocialPlatform = "facebook" | "twitter" | "linkedin" | "instagram";
 
@@ -26,19 +27,19 @@ export type PostItem = {
 const socialLinks = [
   {
     platform: "instagram",
-    url: "https://www.instagram.com/bigwigmediadigital",
+    url: SOCIAL_LINKS.instagram,
   },
   {
     platform: "facebook",
-    url: "https://www.facebook.com/people/Bigwig-Digital/61575340735142/",
+    url: SOCIAL_LINKS.facebook,
   },
   {
     platform: "twitter",
-    url: "https://x.com/bigwig_digital",
+    url: SOCIAL_LINKS.x,
   },
   {
     platform: "linkedin",
-    url: "https://in.linkedin.com/company/bigwig-media-digital",
+    url: SOCIAL_LINKS.linkedin,
   },
 ] as const;
 

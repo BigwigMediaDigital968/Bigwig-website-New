@@ -11,6 +11,7 @@ import { faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
 import logo from "../Assets/bigwig digital logo (11).png";
 import line2 from "../Assets/line2.png";
 import Image from "next/image";
+import { SOCIAL_LINKS } from "../src/data/socialLinks";
 
 function Footer2() {
   return (
@@ -149,23 +150,23 @@ function Footer2() {
               {[
                 {
                   icon: faFacebookF,
-                  href: "https://www.facebook.com/profile.php?id=61575340735142",
+                  href: SOCIAL_LINKS.facebook,
                 },
                 {
                   icon: faInstagram,
-                  href: "https://www.instagram.com/bigwigmediadigital/",
+                  href: SOCIAL_LINKS.instagram,
                 },
                 {
                   icon: faYoutube,
-                  href: "https://www.youtube.com/@BigwigDigital2024",
+                  href: SOCIAL_LINKS.youtube,
                 },
                 {
                   icon: faXTwitter,
-                  href: "https://x.com/bigwig_digital",
+                  href: SOCIAL_LINKS.x,
                 },
                 {
                   icon: faLinkedin,
-                  href: "https://in.linkedin.com/company/bigwig-media-digital",
+                  href: SOCIAL_LINKS.linkedin,
                 },
               ].map((social, index) => (
                 <a

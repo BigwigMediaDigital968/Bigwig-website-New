@@ -8,6 +8,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faFacebookF, faInstagram, faLinkedinIn, faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 import { faShareNodes } from "@fortawesome/free-solid-svg-icons";
 import { EASE, contactFor, focusRing, isLanding } from "./ui";
+import { SOCIAL_LINKS } from "../src/data/socialLinks";
 
 const WHATSAPP_GREEN = "#25D366";
 /** show "back to top" once the visitor is this far down the page */
@@ -149,7 +150,7 @@ const SOCIALS = [
   {
     name: "Facebook",
     icon: faFacebookF,
-    href: "https://www.facebook.com/profile.php?id=61575340735142",
+    href: SOCIAL_LINKS.facebook,
     open: "translate-x-[75px]",
     tone: "text-white",
     bg: "#173e62",
@@ -157,7 +158,7 @@ const SOCIALS = [
   {
     name: "Instagram",
     icon: faInstagram,
-    href: "https://www.instagram.com/bigwig.media.digital?igsh=ODhpeTJzcDRpa25q",
+    href: SOCIAL_LINKS.instagram,
     open: "translate-x-[55px] -translate-y-[55px]",
     tone: "text-[#173e62]",
     bg: "#fff",
@@ -165,7 +166,7 @@ const SOCIALS = [
   {
     name: "LinkedIn",
     icon: faLinkedinIn,
-    href: "https://in.linkedin.com/company/bigwig-media-digital",
+    href: SOCIAL_LINKS.linkedin,
     open: "-translate-y-[75px]",
     tone: "text-white",
     bg: "#173e62",

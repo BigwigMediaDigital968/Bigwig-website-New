@@ -21,6 +21,7 @@ import SocialPlatforms from "../../../../components/services/social-media-optimi
 import { WorkShowcase } from "../../../../components/services/WorkShowcase";
 import Link from "next/link";
 import { inlineLink } from "../../../../components/service/inlineLink";
+import { SOCIAL_LINKS } from "../../../data/socialLinks";
 
 const PATH = "/services/social-media-optimization";
 const URL = `https://www.bigwigmediadigital.com${PATH}`;
@@ -255,11 +256,11 @@ const serviceSchema = {
       addressCountry: "IN",
     },
     sameAs: [
-      "https://www.facebook.com/bigwigmediadigital",
-      "https://www.instagram.com/bigwigmediadigital",
-      "https://in.linkedin.com/company/bigwig-media-digital",
-      "https://twitter.com/bigwigmediadigital",
-      "https://www.youtube.com/@bigwigmediadigital",
+      SOCIAL_LINKS.facebook,
+      SOCIAL_LINKS.instagram,
+      SOCIAL_LINKS.linkedin,
+      SOCIAL_LINKS.x,
+      SOCIAL_LINKS.youtube,
     ],
   },
   areaServed: [
