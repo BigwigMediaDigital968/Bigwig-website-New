@@ -154,8 +154,7 @@ export default function RootLayout({
         {/*
           Third-party tags load after the page is idle (lazyOnload) so they don't compete with the hero.
           reCAPTCHA is not loaded here: useSubmitLead loads it on the first form interaction.
-          GA4 (G-2WEBR7ZVN9 and G-MY747LMT5M) is fired from inside the GTM container, so it is not
-          loaded here as well: a second gtag.js cost ~180 KB and double-counted page views.
+          GA4 (G-MY747LMT5M) is loaded directly below. Do not also fire it from GTM, or page views double-count.
         */}
 
         {/* Microsoft Clarity */}
@@ -169,15 +168,14 @@ export default function RootLayout({
           `}
         </Script>
 
-        {/* Google Tag Manager */}
-        <Script id="gtm" strategy="lazyOnload">
+        {/* Google Analytics (GA4) */}
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-MY747LMT5M" strategy="lazyOnload" />
+        <Script id="ga4" strategy="lazyOnload">
           {`
-            (function(w,d,s,l,i){
-              w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
-              var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&l='+l:'';
-              j.async=true; j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-              f.parentNode.insertBefore(j,f);
-            })(window, document, 'script', 'dataLayer', 'GTM-TMMX5VTN');
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-MY747LMT5M');
           `}
         </Script>
 
